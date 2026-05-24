@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Golden Minutes Hero",
+    "slug": "golden-minutes-hero",
+    "scheme": "goldenminutes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "現場位置の共有と近隣救助者マッチングに位置情報を使用します。",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "現場位置の共有と近隣救助者マッチングに位置情報を使用します。"
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "現場位置の共有と近隣救助者マッチングに位置情報を使用します。"
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "https://ngpqwgqbcukjfwlyvteu.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5ncHF3Z3FiY3VramZ3bHl2dGV1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI0MzQ2MTgsImV4cCI6MjA4ODAxMDYxOH0.v_n9_FF-4OYEwbchP8jIWUZEPzVyFAuLR07tIWH-kM4"
+    }
+  }
+}
